@@ -1,6 +1,6 @@
 context:
   name: proxy-scraper-cli
-  version: "1.34.0"
+  version: "1.34.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/proxy_scraper_cli/proxy_scraper_cli-${{ version }}.tar.gz
-  sha256: 4981ce657ad0ff1034aafe960ce48b840c5edad5d680fb0b5e4a211fd503c7c0
+  sha256: 21691400703f712ccb3d2b4d45f4e61f346edeb1c7fc577986c12b4a3f8de9c3
 
 build:
   number: 0
